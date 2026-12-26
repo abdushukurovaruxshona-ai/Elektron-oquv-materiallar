@@ -464,7 +464,8 @@
     const subject = getSubject(item.subjectId);
     const subjectName = subject ? subject.name : 'Umumiy';
     const subjectColor = subject ? subject.color : '#1f6f5c';
-    const cover = item.cover || '../images/cover-web.svg';
+    const rawCover = item.cover || 'images/cover-web.svg';
+    const cover = rawCover.replace(/^(\.\/|\/|\.\.\/)+/, '');
     const delay = Math.min(index * 45, 360);
 
     return '' +
