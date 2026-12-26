@@ -12,7 +12,7 @@
 (function (window) {
   'use strict';
 
-  const DATA_URL = '../data/catalog.json';
+  const DATA_URL = 'data/catalog.json';
   const DEFAULT_DELAY = 450;
 
   /**
