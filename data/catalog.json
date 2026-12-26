@@ -149,7 +149,7 @@
       "description": "Zamonaviy CSS layout usullari, ustunlar, qatorlar va turli ekran o'lchamlariga moslashuvchan dizayn yaratish bo'yicha taqdimot.",
       "fileType": "PPTX",
       "size": "5.2 MB",
-      "cover": "../images/cover-css.svg",
+      "cover": "images/cover-css.svg",
       "downloads": 37,
       "featured": false
     },
@@ -164,7 +164,7 @@
       "description": "CSS custom properties yordamida ranglar, shriftlar va bo'shliqlarni markazlashgan holda boshqarish usullari.",
       "fileType": "PDF",
       "size": "1.9 MB",
-      "cover": "../images/cover-design.svg",
+      "cover": "images/cover-design.svg",
       "downloads": 9,
       "featured": false
     },
@@ -179,7 +179,7 @@
       "description": "Matritsa amallari, determinant hisoblash, vektorlar chiziqli bog'liqligi va chiziqli tenglamalar tizimini yechish asoslari.",
       "fileType": "PDF",
       "size": "2.8 MB",
-      "cover": "../images/cover-math.svg",
+      "cover": "images/cover-math.svg",
       "downloads": 33,
       "featured": false
     },
