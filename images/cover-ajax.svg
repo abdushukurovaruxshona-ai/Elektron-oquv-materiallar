@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="AJAX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <g fill="#ecfeff" fill-opacity="0.12" stroke="#a5f3fc" stroke-width="2">
+    <rect x="90" y="170" width="150" height="110" rx="14"/>
+    <rect x="560" y="150" width="150" height="150" rx="16"/>
+  </g>
+  <text x="120" y="235" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#ecfeff">Brauzer</text>
+  <g stroke="#ecfeff" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M250 200 C340 140, 460 140, 550 190"/>
+    <path d="M550 260 C460 320, 340 320, 250 260"/>
+    <path d="M530 175 l20 15 -24 6"/>
+    <path d="M270 275 l-20 -15 24 -6"/>
+  </g>
+  <text x="360" y="160" font-family="Courier New, monospace" font-size="22" fill="#cffafe">fetch()</text>
+  <text x="360" y="325" font-family="Courier New, monospace" font-size="22" fill="#cffafe">JSON</text>
+  <g font-family="Courier New, monospace" font-size="20" fill="#cffafe">
+    <text x="590" y="200">{</text>
+    <text x="610" y="230">"ok": true,</text>
+    <text x="610" y="260">"items": []</text>
+    <text x="590" y="290">}</text>
+  </g>
+  <text x="56" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ccfbf1">AJAX</text>
+  <text x="56" y="405" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ffffff" font-weight="700">Ma'lumot almashinuvi</text>
+  <text x="56" y="445" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ccfbf1">Sahifani yangilamasdan yuklash</text>
+</svg>

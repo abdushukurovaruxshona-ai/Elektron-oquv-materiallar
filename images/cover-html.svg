@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="HTML">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <circle cx="660" cy="120" r="150" fill="#fff1f2" fill-opacity="0.1"/>
+  <g transform="translate(430,70)">
+    <path d="M40 0 L280 0 L258 270 L160 300 L62 270 Z" fill="#fff7ed" fill-opacity="0.16" stroke="#fed7aa"/>
+    <path d="M75 55 L245 55 L235 95 L120 95 L128 145 L228 145 L215 235 L160 252 L105 235 L98 190 L130 190 L134 210 L160 218 L186 210 L192 175 L95 175 Z" fill="#ffedd5"/>
+  </g>
+  <text x="56" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ffe4e6">HTML5</text>
+  <text x="56" y="165" font-family="Courier New, monospace" font-size="26" fill="#fff1f2" opacity="0.95">&lt;header&gt;  &lt;nav&gt;</text>
+  <text x="56" y="205" font-family="Courier New, monospace" font-size="26" fill="#fff1f2" opacity="0.95">&lt;main&gt;  &lt;section&gt;</text>
+  <text x="56" y="245" font-family="Courier New, monospace" font-size="26" fill="#fff1f2" opacity="0.95">&lt;article&gt; &lt;footer&gt;</text>
+  <text x="56" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#ffffff" font-weight="700">Semantik HTML</text>
+  <text x="56" y="442" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffe4e6">Toza va ma'noli tuzilma</text>
+</svg>

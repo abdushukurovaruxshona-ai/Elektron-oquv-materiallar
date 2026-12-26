@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Forma">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <g transform="translate(430,90)">
+    <rect x="0" y="0" width="280" height="320" rx="20" fill="#fff1f2" fill-opacity="0.14" stroke="#fecdd3" stroke-width="2"/>
+    <rect x="35" y="55" width="210" height="38" rx="10" fill="#ffffff" fill-opacity="0.18" stroke="#fecdd3"/>
+    <rect x="35" y="115" width="210" height="38" rx="10" fill="#ffffff" fill-opacity="0.18" stroke="#fecdd3"/>
+    <rect x="35" y="175" width="210" height="70" rx="10" fill="#ffffff" fill-opacity="0.18" stroke="#fecdd3"/>
+    <rect x="35" y="265" width="120" height="34" rx="17" fill="#ffe4e6"/>
+    <text x="60" y="288" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9f1239">Yuborish</text>
+    <circle cx="225" cy="74" r="11" fill="#86efac"/>
+    <path d="M220 74 l4 4 8 -9" fill="none" stroke="#14532d" stroke-width="2"/>
+    <circle cx="225" cy="134" r="11" fill="#fca5a5"/>
+    <path d="M220 129 l10 10 M230 129 l-10 10" fill="none" stroke="#7f1d1d" stroke-width="2"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffe4e6">
+    <text x="56" y="180" font-size="24">Ism *</text>
+    <text x="56" y="230" font-size="24">Email *</text>
+    <text x="56" y="280" font-size="24">Xabar *</text>
+  </g>
+  <text x="56" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ffe4e6">VALIDATSIYA</text>
+  <text x="56" y="405" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ffffff" font-weight="700">Forma tekshiruvi</text>
+  <text x="56" y="445" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffe4e6">Xatolarni oldini olish</text>
+</svg>

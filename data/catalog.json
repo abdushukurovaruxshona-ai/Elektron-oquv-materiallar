@@ -1,0 +1,353 @@
+{
+  "meta": {
+    "course": "Web dasturlashga kirish",
+    "project": "Talabalar uchun elektron o'quv materiallari va referatlar katalogi",
+    "author": "Abdushukurova Ruxshona",
+    "academicYear": "2025-2026"
+  },
+  "subjects": [
+    {
+      "id": "subj-1",
+      "name": "Web dasturlashga kirish",
+      "code": "WEB101",
+      "teacher": "M. Olimov",
+      "credits": 4,
+      "hours": 120,
+      "description": "Internet, veb-saytlar ishlash prinsipi, mijoz-server arxitekturasi va zamonaviy web texnologiyalarining asoslari o'rganiladi.",
+      "color": "#1f6f5c"
+    },
+    {
+      "id": "subj-2",
+      "name": "Obyektga yo'naltirilgan dasturlash",
+      "code": "OOP201",
+      "teacher": "M. Olimov",
+      "credits": 5,
+      "hours": 150,
+      "description": "Sinf va obyekt, inkapsulyatsiya, meros olish hamda polimorfizm tamoyillari asosida dasturlash ko'nikmalari shakllantiriladi.",
+      "color": "#d9862a"
+    },
+    {
+      "id": "subj-3",
+      "name": "HTML va CSS asoslari",
+      "code": "WEB102",
+      "teacher": "D. Raximova",
+      "credits": 4,
+      "hours": 120,
+      "description": "Semantik HTML, CSS selektorlari, Flexbox va Grid yordamida zamonaviy, moslashuvchan veb-interfeyslar yaratish o'rgatiladi.",
+      "color": "#2a7a9b"
+    },
+    {
+      "id": "subj-4",
+      "name": "Chiziqli algebra va differensial tenglamalar",
+      "code": "MAT204",
+      "teacher": "M. Aliyeva",
+      "credits": 5,
+      "hours": 150,
+      "description": "Vektorlar, matritsalar, determinantlar hamda oddiy differensial tenglamalarni yechish usullari nazariya va amaliyot bilan yoritiladi.",
+      "color": "#7a5ab8"
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-1",
+      "title": "Internet va WWW qanday ishlaydi",
+      "subjectId": "subj-1",
+      "type": "Ma'ruza",
+      "author": "Abdushukurova Ruxshona",
+      "date": "2026-02-10",
+      "status": "Tasdiqlangan",
+      "description": "Brauzer, server, HTTP so'rovi va javobi, domen hamda hosting tushunchalari sodda misollar bilan yoritilgan.",
+      "fileType": "PDF",
+      "size": "2.4 MB",
+      "cover": "../images/cover-web.svg",
+      "downloads": 48,
+      "featured": true
+    },
+    {
+      "id": "mat-2",
+      "title": "Mijoz-server arxitekturasi bo'yicha referat",
+      "subjectId": "subj-1",
+      "type": "Referat",
+      "author": "N. Qodirova",
+      "date": "2026-03-05",
+      "status": "Kutilmoqda",
+      "description": "Mijoz va server o'rtasidagi aloqa modeli, so'rov-javob sikli va real hayotdagi qo'llanilishi haqida referat.",
+      "fileType": "DOCX",
+      "size": "1.1 MB",
+      "cover": "../images/cover-network.svg",
+      "downloads": 12,
+      "featured": false
+    },
+    {
+      "id": "mat-3",
+      "title": "Sinf, obyekt va metodlar asoslari",
+      "subjectId": "subj-2",
+      "type": "Ma'ruza",
+      "author": "M. Olimov",
+      "date": "2026-02-18",
+      "status": "Tasdiqlangan",
+      "description": "Obyektga yo'naltirilgan dasturlashning asosiy tushunchalari: sinf, obyekt, xossa, metod va konstruktorlar misollar bilan tushuntirilgan.",
+      "fileType": "PDF",
+      "size": "3.4 MB",
+      "cover": "../images/cover-oop.svg",
+      "downloads": 57,
+      "featured": true
+    },
+    {
+      "id": "mat-4",
+      "title": "Meros olish va polimorfizm bo'yicha referat",
+      "subjectId": "subj-2",
+      "type": "Referat",
+      "author": "J. Mahmudov",
+      "date": "2026-03-22",
+      "status": "Rad etilgan",
+      "description": "Ota sinf va voris sinf munosabati, usulni qayta yozish va interfeyslar orqali polimorfizmni amalga oshirish haqida referat.",
+      "fileType": "DOCX",
+      "size": "1.3 MB",
+      "cover": "../images/cover-js.svg",
+      "downloads": 8,
+      "featured": false
+    },
+    {
+      "id": "mat-5",
+      "title": "Inkapsulyatsiya va obyekt yaratish amaliyoti",
+      "subjectId": "subj-2",
+      "type": "Amaliy",
+      "author": "Abdushukurova Ruxshona",
+      "date": "2026-03-14",
+      "status": "Tasdiqlangan",
+      "description": "Ma'lumotlarni yashirish, getter/setter metodlari va sinf asosida obyektlar yaratish bo'yicha bosqichma-bosqich amaliy ish.",
+      "fileType": "PDF",
+      "size": "2.6 MB",
+      "cover": "../images/cover-project.svg",
+      "downloads": 41,
+      "featured": false
+    },
+    {
+      "id": "mat-6",
+      "title": "Semantik HTML elementlari qo'llanmasi",
+      "subjectId": "subj-3",
+      "type": "Amaliy",
+      "author": "Abdushukurova Ruxshona",
+      "date": "2026-02-22",
+      "status": "Tasdiqlangan",
+      "description": "header, nav, main, section, article va footer elementlaridan to'g'ri foydalanish bo'yicha amaliy qo'llanma.",
+      "fileType": "PDF",
+      "size": "3.8 MB",
+      "cover": "../images/cover-html.svg",
+      "downloads": 65,
+      "featured": true
+    },
+    {
+      "id": "mat-7",
+      "title": "Flexbox va Grid: moslashuvchan sahifa tartibi",
+      "subjectId": "subj-3",
+      "type": "Taqdimot",
+      "author": "D. Raximova",
+      "date": "2026-03-18",
+      "status": "Tasdiqlangan",
+      "description": "Zamonaviy CSS layout usullari, ustunlar, qatorlar va turli ekran o'lchamlariga moslashuvchan dizayn yaratish bo'yicha taqdimot.",
+      "fileType": "PPTX",
+      "size": "5.2 MB",
+      "cover": "../images/cover-css.svg",
+      "downloads": 37,
+      "featured": false
+    },
+    {
+      "id": "mat-8",
+      "title": "CSS o'zgaruvchilar va dizayn tizimi",
+      "subjectId": "subj-3",
+      "type": "Referat",
+      "author": "M. Sobirova",
+      "date": "2026-04-02",
+      "status": "Kutilmoqda",
+      "description": "CSS custom properties yordamida ranglar, shriftlar va bo'shliqlarni markazlashgan holda boshqarish usullari.",
+      "fileType": "PDF",
+      "size": "1.9 MB",
+      "cover": "../images/cover-design.svg",
+      "downloads": 9,
+      "featured": false
+    },
+    {
+      "id": "mat-9",
+      "title": "Matritsalar, determinantlar va vektor fazolar",
+      "subjectId": "subj-4",
+      "type": "Ma'ruza",
+      "author": "M. Aliyeva",
+      "date": "2026-02-28",
+      "status": "Tasdiqlangan",
+      "description": "Matritsa amallari, determinant hisoblash, vektorlar chiziqli bog'liqligi va chiziqli tenglamalar tizimini yechish asoslari.",
+      "fileType": "PDF",
+      "size": "2.8 MB",
+      "cover": "../images/cover-math.svg",
+      "downloads": 33,
+      "featured": false
+    },
+    {
+      "id": "mat-10",
+      "title": "Oddiy differensial tenglamalar yechish usullari",
+      "subjectId": "subj-4",
+      "type": "Amaliy",
+      "author": "B. Hamidov",
+      "date": "2026-04-15",
+      "status": "Kutilmoqda",
+      "description": "Ajratilgan o'zgaruvchilar, birinchi tartibli chiziqli va ikkinchi tartibli tenglamalarni yechish bo'yicha namunaviy masalalar.",
+      "fileType": "PDF",
+      "size": "3.5 MB",
+      "cover": "../images/cover-diff.svg",
+      "downloads": 15,
+      "featured": false
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-1",
+      "materialTitle": "Internet va WWW qanday ishlaydi",
+      "student": "Abdushukurova Ruxshona",
+      "subjectId": "subj-1",
+      "kind": "document",
+      "format": "PDF",
+      "size": "2.4 MB",
+      "submittedAt": "2026-02-10 14:30",
+      "note": "Yakuniy variant, rasm va izohlar bilan.",
+      "fileName": "internet-www-qanday-ishlaydi.pdf"
+    },
+    {
+      "id": "sub-2",
+      "materialTitle": "Sinf, obyekt va metodlar asoslari",
+      "student": "Abdushukurova Ruxshona",
+      "subjectId": "subj-2",
+      "kind": "image",
+      "format": "PNG",
+      "size": "1.7 MB",
+      "submittedAt": "2026-02-18 09:15",
+      "note": "Sinf va obyekt munosabatini ko'rsatuvchi UML sxema (skrinshot).",
+      "fileName": "sinf-obyekt-uml-sxema.png"
+    },
+    {
+      "id": "sub-3",
+      "materialTitle": "Inkapsulyatsiya va obyekt yaratish amaliyoti",
+      "student": "Abdushukurova Ruxshona",
+      "subjectId": "subj-2",
+      "kind": "video",
+      "format": "MP4",
+      "size": "18.6 MB",
+      "submittedAt": "2026-03-14 16:45",
+      "note": "Amaliy topshiriq bajarilishining qisqa video namoyishi.",
+      "fileName": "inkapsulyatsiya-amaliy-namoyish.mp4"
+    },
+    {
+      "id": "sub-4",
+      "materialTitle": "Flexbox va Grid: moslashuvchan sahifa tartibi",
+      "student": "D. Raximova",
+      "subjectId": "subj-3",
+      "kind": "image",
+      "format": "JPG",
+      "size": "0.8 MB",
+      "submittedAt": "2026-03-18 13:20",
+      "note": "Grid ustunlari va moslashuvchan tartib namunasi.",
+      "fileName": "flexbox-grid-tartib.jpg"
+    },
+    {
+      "id": "sub-5",
+      "materialTitle": "Matritsalar, determinantlar va vektor fazolar",
+      "student": "M. Aliyeva",
+      "subjectId": "subj-4",
+      "kind": "document",
+      "format": "PDF",
+      "size": "2.8 MB",
+      "submittedAt": "2026-02-28 11:00",
+      "note": "Ma'ruza matni va masalalar to'plami.",
+      "fileName": "matritsalar-determinantlar.pdf"
+    },
+    {
+      "id": "sub-6",
+      "materialTitle": "Oddiy differensial tenglamalar yechish usullari",
+      "student": "B. Hamidov",
+      "subjectId": "subj-4",
+      "kind": "video",
+      "format": "MP4",
+      "size": "24.2 MB",
+      "submittedAt": "2026-04-15 10:05",
+      "note": "Tenglamani yechish bosqichlari bo'yicha qisqa tushuntirish videosi.",
+      "fileName": "differensial-tenglama-yechish.mp4"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "dec-1",
+      "materialId": "mat-1",
+      "materialTitle": "Internet va WWW qanday ishlaydi",
+      "reviewer": "A. Karimov",
+      "reviewerRole": "Moderator",
+      "status": "Tasdiqlangan",
+      "comment": "Mavzu to'liq yoritilgan, misollar tushunarli. Katalogga joylashtirishga tavsiya etiladi.",
+      "date": "2026-02-11"
+    },
+    {
+      "id": "dec-2",
+      "materialId": "mat-2",
+      "materialTitle": "Mijoz-server arxitekturasi bo'yicha referat",
+      "reviewer": "A. Karimov",
+      "reviewerRole": "Moderator",
+      "status": "Kutilmoqda",
+      "comment": "Asosiy qism yaxshi, ammo xulosa va manbalar ro'yxatini to'ldirish kerak.",
+      "date": "2026-03-06"
+    },
+    {
+      "id": "dec-3",
+      "materialId": "mat-4",
+      "materialTitle": "Meros olish va polimorfizm bo'yicha referat",
+      "reviewer": "S. Tursunov",
+      "reviewerRole": "Moderator",
+      "status": "Rad etilgan",
+      "comment": "Kod misollari yetarli emas va meros olish tamoyili yuzaki yoritilgan. Qayta ishlash tavsiya etiladi.",
+      "date": "2026-03-23"
+    },
+    {
+      "id": "dec-4",
+      "materialId": "mat-8",
+      "materialTitle": "CSS o'zgaruvchilar va dizayn tizimi",
+      "reviewer": "D. Raximova",
+      "reviewerRole": "Moderator",
+      "status": "Kutilmoqda",
+      "comment": "Mavzu dolzarb, amaliy misollarni ko'paytirish maqsadga muvofiq.",
+      "date": "2026-04-03"
+    },
+    {
+      "id": "dec-5",
+      "materialId": "mat-10",
+      "materialTitle": "Oddiy differensial tenglamalar yechish usullari",
+      "reviewer": "M. Aliyeva",
+      "reviewerRole": "Administrator",
+      "status": "Kutilmoqda",
+      "comment": "Hisoblashlar to'g'ri, lekin boshlang'ich shart bilan bog'liq izohni kengaytirish kerak.",
+      "date": "2026-04-16"
+    }
+  ],
+  "dashboard": {
+    "activeUsers": [
+      { "id": "u1", "name": "Abdushukurova Ruxshona", "role": "Talaba", "subjectId": "subj-3", "page": "Semantik HTML elementlari" },
+      { "id": "u2", "name": "M. Olimov", "role": "O'qituvchi", "subjectId": "subj-2", "page": "Sinf, obyekt va metodlar" },
+      { "id": "u3", "name": "M. Sobirova", "role": "Talaba", "subjectId": "subj-2", "page": "Inkapsulyatsiya amaliyoti" },
+      { "id": "u4", "name": "B. Hamidov", "role": "Talaba", "subjectId": "subj-4", "page": "Differensial tenglamalar" },
+      { "id": "u5", "name": "D. Raximova", "role": "O'qituvchi", "subjectId": "subj-3", "page": "Flexbox va Grid" }
+    ],
+    "activityLog": [
+      { "id": "a1", "user": "Abdushukurova Ruxshona", "role": "Talaba", "action": "Kirdi", "time": "09:12", "detail": "Katalog bosh sahifasi" },
+      { "id": "a2", "user": "J. Mahmudov", "role": "Talaba", "action": "Chiqdi", "time": "09:18", "detail": "Sessiya yakunlandi" },
+      { "id": "a3", "user": "S. Tursunov", "role": "O'qituvchi", "action": "Kirdi", "time": "09:24", "detail": "Tekshirish qarorlari" },
+      { "id": "a4", "user": "M. Sobirova", "role": "Talaba", "action": "Kirdi", "time": "09:31", "detail": "Materiallar bo'limi" },
+      { "id": "a5", "user": "N. Qodirova", "role": "Talaba", "action": "Chiqdi", "time": "09:40", "detail": "Sessiya yakunlandi" },
+      { "id": "a6", "user": "B. Hamidov", "role": "Talaba", "action": "Kirdi", "time": "09:45", "detail": "Topshirilgan fayllar" }
+    ],
+    "studyStats": [
+      { "subjectId": "subj-1", "learners": 86, "views": 214 },
+      { "subjectId": "subj-2", "learners": 124, "views": 318 },
+      { "subjectId": "subj-3", "learners": 152, "views": 402 },
+      { "subjectId": "subj-4", "learners": 68, "views": 176 }
+    ],
+    "todayLogins": 34,
+    "studyHours": 128
+  }
+}

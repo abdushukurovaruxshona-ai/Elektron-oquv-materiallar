@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="CSS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <g transform="translate(430,70)" stroke="#bfdbfe" stroke-width="2">
+    <path d="M40 0 L280 0 L258 270 L160 300 L62 270 Z" fill="#eff6ff" fill-opacity="0.16"/>
+    <path d="M75 55 L245 55 L238 95 L120 95 L126 135 L232 135 L215 235 L160 252 L105 235 L99 195 L131 195 L135 210 L160 218 L185 210 L190 165 L95 165 Z" fill="#dbeafe"/>
+  </g>
+  <g stroke="#e0f2fe" stroke-width="2" fill="#ffffff" fill-opacity="0.08">
+    <rect x="70" y="140" width="280" height="170" rx="14"/>
+    <rect x="90" y="160" width="240" height="36" rx="8" fill="#93c5fd" fill-opacity="0.25"/>
+    <rect x="90" y="210" width="110" height="80" rx="8"/>
+    <rect x="212" y="210" width="118" height="36" rx="8"/>
+    <rect x="212" y="254" width="118" height="36" rx="8"/>
+  </g>
+  <text x="56" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#dbeafe">CSS3 LAYOUT</text>
+  <text x="56" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#ffffff" font-weight="700">Flexbox &amp; Grid</text>
+  <text x="56" y="442" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#dbeafe">Moslashuvchan sahifa tartibi</text>
+</svg>

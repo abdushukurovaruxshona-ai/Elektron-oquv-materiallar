@@ -1,0 +1,32 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Web asoslari">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#134e4a"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <circle cx="640" cy="110" r="170" fill="#ffffff" fill-opacity="0.08"/>
+  <circle cx="120" cy="420" r="160" fill="#0f766e" fill-opacity="0.35"/>
+  <g stroke="#d1fae5" stroke-width="2" fill="none" opacity="0.9">
+    <circle cx="400" cy="250" r="52" fill="#ecfeff" fill-opacity="0.12"/>
+    <ellipse cx="400" cy="250" rx="130" ry="52"/>
+    <ellipse cx="400" cy="250" rx="52" ry="130"/>
+    <line x1="270" y1="250" x2="530" y2="250"/>
+    <line x1="400" y1="120" x2="400" y2="380"/>
+  </g>
+  <g fill="#ecfeff">
+    <circle cx="270" cy="250" r="7"/><circle cx="530" cy="250" r="7"/>
+    <circle cx="400" cy="120" r="7"/><circle cx="400" cy="380" r="7"/>
+    <circle cx="492" cy="170" r="6"/><circle cx="308" cy="330" r="6"/>
+  </g>
+  <path d="M520 70 L700 70 L700 170 L640 170 L610 210 L610 170 L520 170 Z" fill="url(#glow)" stroke="#ccfbf1" stroke-opacity="0.45"/>
+  <text x="56" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ccfbf1" opacity="0.95">WEB ASOSLARI</text>
+  <text x="56" y="385" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#ffffff" font-weight="700">Internet va WWW</text>
+  <text x="56" y="430" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#d1fae5">Tarmoq qanday ishlaydi?</text>
+  <rect x="56" y="452" width="180" height="8" rx="4" fill="#99f6e4"/>
+</svg>
